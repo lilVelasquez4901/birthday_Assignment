@@ -1,0 +1,9 @@
+# birthday_Assignment
+1Q. An event handler would be used in the case of a user creating or deleting something in a form. useEffect is usually only used when something in react needs to synchronize with something outside react. Like the variable we use to affirm it is the present day of a birthday.
+2Q. This proves that the cleanup runs only once, so too does the startup as tick is the only log that runs immediately after. However, removal of the cleanup line instead makes it tick twice every second. Because of strictmode, it has essentially two separate timers ticking down, causing the double ticks without cleanup to keep it in place. This is demonstrated with the double start lines. The bug is easy to miss because it will not error if you do not add clearInterval() and instead continue on without warning its absent. The only way to tell its absent is to red lines.
+3Q. It will tick for every second in a day and send constantly alerts of someone's birthday. Never allowing the user to escape it until the day's over.
+3J. I feel like I wish to leave the alert alone, it will run again on refresh, but will assert deleted birthdays (which will be eliminated when localStorage is set up). It feels better to not make it more complex than necessary for what is a simple alert most will delete.
+
+Part 5
+1. For the first executive decision, I chose to make a bunch of components rather than cramping the App with what would've been several components. They should be reusuable but in this case, it is to maintain a semblance of order amongst the files. This too also allows for the functions to be separated and only used by the files that need them. For example, the countdowns themselves being included in Clock.jsx. This allows the time to be rendered properly rather than being stored in state. 
+2. 

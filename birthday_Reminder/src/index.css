@@ -21,4 +21,14 @@
     background: #e0f2f8;
     color: #087ea4;
     font-weight: bold;
+} .banner {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    background: #fff4ce;
+    font-weight: bold;
 }
